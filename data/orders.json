@@ -1,0 +1,13 @@
+[
+  {
+    "id": "d7e82714-ba01-4a26-994f-9b4bb9e1ff20",
+    "customerId": 6923066911,
+    "item": "Pants",
+    "pickup": "germany",
+    "destination": "poland",
+    "phone": "1234",
+    "status": "delivered",
+    "courierId": 6923066911,
+    "createdAt": "2025-11-18T15:44:12.578Z"
+  }
+]
